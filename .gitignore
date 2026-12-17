@@ -1,0 +1,4 @@
+__pycache__/
+*.py[cod]
+cedule.db
+cedule.db-*
